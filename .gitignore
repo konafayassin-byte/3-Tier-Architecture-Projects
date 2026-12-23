@@ -1,0 +1,12 @@
+﻿.vs/
+*.vsidx
+*.suo
+*.user
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.log
+*.tmp
