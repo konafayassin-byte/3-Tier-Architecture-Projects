@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A1111111-1111-1111-1111-111111111111}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>MyDVLD</RootNamespace>
+    <AssemblyName>MyDVLD</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Global\cls_Theme_Helper.cs" />
+    <Compile Include="Global\cls_Global.cs" />
+    <Compile Include="Global\cls_Util.cs" />
+    <Compile Include="Global\cls_Validation.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Login\frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login\frm_Login.Designer.cs">
+      <DependentUpon>frm_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Main.Designer.cs">
+      <DependentUpon>frm_Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\Controls\ctrl_Person_Card.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="People\Controls\ctrl_Person_Card.Designer.cs">
+      <DependentUpon>ctrl_Person_Card.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\Controls\ctrl_Person_Card_With_Filter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="People\Controls\ctrl_Person_Card_With_Filter.Designer.cs">
+      <DependentUpon>ctrl_Person_Card_With_Filter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\frm_List_People.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="People\frm_List_People.Designer.cs">
+      <DependentUpon>frm_List_People.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\frm_Add_Update_Person.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="People\frm_Add_Update_Person.Designer.cs">
+      <DependentUpon>frm_Add_Update_Person.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\frm_Show_Person_Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="People\frm_Show_Person_Info.Designer.cs">
+      <DependentUpon>frm_Show_Person_Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Controls\ctrl_User_Card.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Users\Controls\ctrl_User_Card.Designer.cs">
+      <DependentUpon>ctrl_User_Card.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\frm_List_Users.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\frm_List_Users.Designer.cs">
+      <DependentUpon>frm_List_Users.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\frm_Add_Update_User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\frm_Add_Update_User.Designer.cs">
+      <DependentUpon>frm_Add_Update_User.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\frm_User_Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\frm_User_Info.Designer.cs">
+      <DependentUpon>frm_User_Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\frm_Change_Password.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\frm_Change_Password.Designer.cs">
+      <DependentUpon>frm_Change_Password.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Controls\ctrl_Application_Basic_Info.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Applications\Controls\ctrl_Application_Basic_Info.Designer.cs">
+      <DependentUpon>ctrl_Application_Basic_Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Local Driving License\ctrl_Driving_License_Application_Info.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Applications\Local Driving License\ctrl_Driving_License_Application_Info.Designer.cs">
+      <DependentUpon>ctrl_Driving_License_Application_Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Local Driving License\frm_Local_Driving_License.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Local Driving License\frm_Local_Driving_License.Designer.cs">
+      <DependentUpon>frm_Local_Driving_License.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Local Driving License\frm_List_Local_Driving_License_Applications.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Local Driving License\frm_List_Local_Driving_License_Applications.Designer.cs">
+      <DependentUpon>frm_List_Local_Driving_License_Applications.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Local Driving License\frm_Local_Driving_License_Application_Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Local Driving License\frm_Local_Driving_License_Application_Info.Designer.cs">
+      <DependentUpon>frm_Local_Driving_License_Application_Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\frm_List_Test_Appointments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\frm_List_Test_Appointments.Designer.cs">
+      <DependentUpon>frm_List_Test_Appointments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Controls\ctrl_Schedule_Test.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Tests\Controls\ctrl_Schedule_Test.Designer.cs">
+      <DependentUpon>ctrl_Schedule_Test.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\frm_Schedule_Test.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\frm_Schedule_Test.Designer.cs">
+      <DependentUpon>frm_Schedule_Test.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Controls\ctrl_Scheduled_Test.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Tests\Controls\ctrl_Scheduled_Test.Designer.cs">
+      <DependentUpon>ctrl_Scheduled_Test.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\frm_Take_Test.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\frm_Take_Test.Designer.cs">
+      <DependentUpon>frm_Take_Test.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\Local Licenses\frm_Issue_Driver_License_First_Time.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Licenses\Local Licenses\frm_Issue_Driver_License_First_Time.Designer.cs">
+      <DependentUpon>frm_Issue_Driver_License_First_Time.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\Local Licenses\Controls\ctrl_Driver_License_Info.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Licenses\Local Licenses\Controls\ctrl_Driver_License_Info.Designer.cs">
+      <DependentUpon>ctrl_Driver_License_Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\Local Licenses\Controls\ctrl_Driver_License_Info_With_Filter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Licenses\Local Licenses\Controls\ctrl_Driver_License_Info_With_Filter.Designer.cs">
+      <DependentUpon>ctrl_Driver_License_Info_With_Filter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\Local Licenses\frm_Show_License_Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Licenses\Local Licenses\frm_Show_License_Info.Designer.cs">
+      <DependentUpon>frm_Show_License_Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\Controls\ctrl_Driver_Licenses.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Licenses\Controls\ctrl_Driver_Licenses.Designer.cs">
+      <DependentUpon>ctrl_Driver_Licenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\frm_Show_Person_License_History.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Licenses\frm_Show_Person_License_History.Designer.cs">
+      <DependentUpon>frm_Show_Person_License_History.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Renew Local License\frm_Renew_Local_Driving_License.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Renew Local License\frm_Renew_Local_Driving_License.Designer.cs">
+      <DependentUpon>frm_Renew_Local_Driving_License.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Replace Lost Or Damaged License\frm_Replace_Lost_Or_Damaged_License.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Replace Lost Or Damaged License\frm_Replace_Lost_Or_Damaged_License.Designer.cs">
+      <DependentUpon>frm_Replace_Lost_Or_Damaged_License.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\Detain License\frm_Detain_License.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Licenses\Detain License\frm_Detain_License.Designer.cs">
+      <DependentUpon>frm_Detain_License.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Release Detained License\frm_Release_Detained_License.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Release Detained License\frm_Release_Detained_License.Designer.cs">
+      <DependentUpon>frm_Release_Detained_License.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Release Detained License\frm_List_Detained_Licenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Release Detained License\frm_List_Detained_Licenses.Designer.cs">
+      <DependentUpon>frm_List_Detained_Licenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\International License\frm_New_International_License.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\International License\frm_New_International_License.Designer.cs">
+      <DependentUpon>frm_New_International_License.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Licenses\International Licenses\frm_Show_International_License_Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Licenses\International Licenses\frm_Show_International_License_Info.Designer.cs">
+      <DependentUpon>frm_Show_International_License_Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\International License\frm_List_International_License_Applications.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\International License\frm_List_International_License_Applications.Designer.cs">
+      <DependentUpon>frm_List_International_License_Applications.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Drivers\frm_List_Drivers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Drivers\frm_List_Drivers.Designer.cs">
+      <DependentUpon>frm_List_Drivers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Application Types\frm_List_Application_Types.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Application Types\frm_List_Application_Types.Designer.cs">
+      <DependentUpon>frm_List_Application_Types.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Application Types\frm_Edit_Application_Type.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Application Types\frm_Edit_Application_Type.Designer.cs">
+      <DependentUpon>frm_Edit_Application_Type.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Test Types\frm_List_Test_Types.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\Test Types\frm_List_Test_Types.Designer.cs">
+      <DependentUpon>frm_List_Test_Types.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Test Types\frm_Edit_Test_Type.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\Test Types\frm_Edit_Test_Type.Designer.cs">
+      <DependentUpon>frm_Edit_Test_Type.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DVLD_BAL\DVLD_BAL.csproj">
+      <Project>{B2222222-2222-2222-2222-222222222222}</Project>
+      <Name>DVLD_BAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
